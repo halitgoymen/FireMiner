@@ -1,0 +1,309 @@
+{
+  "student": "Efe Yaman Sir (23040301057)",
+  "feature_selection": "Gomulu Agac Tabanli (SelectFromModel + ExtraTreesClassifier, threshold=median)",
+  "best_model_key": "HistGradientBoosting (Ayarli) | Tumu (Referans)",
+  "best_params": {
+    "DecisionTree": {
+      "min_samples_leaf": 15,
+      "max_features": null,
+      "max_depth": 24
+    },
+    "LogisticRegression": {
+      "C": 2.0
+    },
+    "RandomForest": {
+      "min_samples_leaf": 5,
+      "max_features": "sqrt",
+      "max_depth": 16
+    },
+    "HistGradientBoosting": {
+      "min_samples_leaf": 20,
+      "max_leaf_nodes": 31,
+      "learning_rate": 0.15,
+      "l2_regularization": 5.0
+    }
+  },
+  "n_features_all": 185,
+  "n_features_selected": 93,
+  "table": [
+    {
+      "Aile": "Kukla",
+      "Model": "DummyClassifier (most_frequent)",
+      "Oznitelik Alt Kumesi": "Tumu (Referans) (185)",
+      "CV Macro-F1": "0.0335 ± 0.0000",
+      "CV Bal. Acc": "0.0833 ± 0.0000",
+      "CV Accuracy": "0.2514 ± 0.0000",
+      "CV ROC-AUC": "0.5000 ± 0.0000",
+      "CV Arson Rec": "0.0000 ± 0.0000",
+      "Train Macro-F1": 0.0335,
+      "Test Macro-F1": 0.0335,
+      "Test Bal. Acc": 0.0833,
+      "Test Accuracy": 0.2514,
+      "Test ROC-AUC": 0.5,
+      "Test Arson Rec": 0.0,
+      "Egitim Suresi (sn/kat)": 1.7
+    },
+    {
+      "Aile": "Temel",
+      "Model": "DecisionTree (Ayarli)",
+      "Oznitelik Alt Kumesi": "Tumu (Referans) (185)",
+      "CV Macro-F1": "0.2816 ± 0.0021",
+      "CV Bal. Acc": "0.3949 ± 0.0082",
+      "CV Accuracy": "0.3617 ± 0.0018",
+      "CV ROC-AUC": "0.7610 ± 0.0056",
+      "CV Arson Rec": "0.4037 ± 0.0117",
+      "Train Macro-F1": 0.3779,
+      "Test Macro-F1": 0.284,
+      "Test Bal. Acc": 0.3927,
+      "Test Accuracy": 0.3643,
+      "Test ROC-AUC": 0.764,
+      "Test Arson Rec": 0.406,
+      "Egitim Suresi (sn/kat)": 22.8
+    },
+    {
+      "Aile": "Temel",
+      "Model": "DecisionTree (Ayarli)",
+      "Oznitelik Alt Kumesi": "Gomulu Agac (Medyan) (92)",
+      "CV Macro-F1": "0.2804 ± 0.0014",
+      "CV Bal. Acc": "0.3922 ± 0.0058",
+      "CV Accuracy": "0.3594 ± 0.0024",
+      "CV ROC-AUC": "0.7605 ± 0.0036",
+      "CV Arson Rec": "0.3960 ± 0.0069",
+      "Train Macro-F1": 0.3784,
+      "Test Macro-F1": 0.2831,
+      "Test Bal. Acc": 0.3968,
+      "Test Accuracy": 0.3615,
+      "Test ROC-AUC": 0.7629,
+      "Test Arson Rec": 0.4041,
+      "Egitim Suresi (sn/kat)": 25.2
+    },
+    {
+      "Aile": "Temel",
+      "Model": "LogisticRegression (C=2.0)",
+      "Oznitelik Alt Kumesi": "Gomulu Agac (Medyan) (92)",
+      "CV Macro-F1": "0.2516 ± 0.0018",
+      "CV Bal. Acc": "0.3859 ± 0.0053",
+      "CV Accuracy": "0.3270 ± 0.0029",
+      "CV ROC-AUC": "0.8069 ± 0.0018",
+      "CV Arson Rec": "0.2995 ± 0.0108",
+      "Train Macro-F1": 0.2526,
+      "Test Macro-F1": 0.2482,
+      "Test Bal. Acc": 0.3821,
+      "Test Accuracy": 0.3231,
+      "Test ROC-AUC": 0.8068,
+      "Test Arson Rec": 0.2952,
+      "Egitim Suresi (sn/kat)": 22.6
+    },
+    {
+      "Aile": "Topluluk",
+      "Model": "RandomForest (Ayarli)",
+      "Oznitelik Alt Kumesi": "Gomulu Agac (Medyan) (92)",
+      "CV Macro-F1": "0.3130 ± 0.0016",
+      "CV Bal. Acc": "0.4320 ± 0.0037",
+      "CV Accuracy": "0.4131 ± 0.0026",
+      "CV ROC-AUC": "0.8373 ± 0.0016",
+      "CV Arson Rec": "0.4217 ± 0.0071",
+      "Train Macro-F1": 0.3537,
+      "Test Macro-F1": 0.3139,
+      "Test Bal. Acc": 0.4397,
+      "Test Accuracy": 0.4112,
+      "Test ROC-AUC": 0.8386,
+      "Test Arson Rec": 0.4064,
+      "Egitim Suresi (sn/kat)": 17.2
+    },
+    {
+      "Aile": "Topluluk",
+      "Model": "HistGradientBoosting (Ayarli)",
+      "Oznitelik Alt Kumesi": "Tumu (Referans) (185)",
+      "CV Macro-F1": "0.3311 ± 0.0016",
+      "CV Bal. Acc": "0.4606 ± 0.0034",
+      "CV Accuracy": "0.4275 ± 0.0021",
+      "CV ROC-AUC": "0.8554 ± 0.0011",
+      "CV Arson Rec": "0.4714 ± 0.0047",
+      "Train Macro-F1": 0.3643,
+      "Test Macro-F1": 0.3329,
+      "Test Bal. Acc": 0.465,
+      "Test Accuracy": 0.4289,
+      "Test ROC-AUC": 0.8598,
+      "Test Arson Rec": 0.48,
+      "Egitim Suresi (sn/kat)": 29.8
+    },
+    {
+      "Aile": "Topluluk",
+      "Model": "HistGradientBoosting (Ayarli)",
+      "Oznitelik Alt Kumesi": "Gomulu Agac (Medyan) (92)",
+      "CV Macro-F1": "0.3302 ± 0.0019",
+      "CV Bal. Acc": "0.4597 ± 0.0043",
+      "CV Accuracy": "0.4266 ± 0.0032",
+      "CV ROC-AUC": "0.8539 ± 0.0008",
+      "CV Arson Rec": "0.4693 ± 0.0042",
+      "Train Macro-F1": 0.3647,
+      "Test Macro-F1": 0.331,
+      "Test Bal. Acc": 0.4635,
+      "Test Accuracy": 0.4265,
+      "Test ROC-AUC": 0.8567,
+      "Test Arson Rec": 0.4756,
+      "Egitim Suresi (sn/kat)": 19.0
+    }
+  ],
+  "per_class_test": [
+    {
+      "Sinif": "Structure",
+      "Precision": 0.032201610080504026,
+      "Recall": 0.46,
+      "F1": 0.06018972849198561,
+      "Destek": 200
+    },
+    {
+      "Sinif": "Powerline",
+      "Precision": 0.06734453286177425,
+      "Recall": 0.5981675392670157,
+      "F1": 0.12105960264900663,
+      "Destek": 764
+    },
+    {
+      "Sinif": "Smoking",
+      "Precision": 0.11565920990004759,
+      "Recall": 0.17381974248927037,
+      "F1": 0.13889682766504716,
+      "Destek": 2796
+    },
+    {
+      "Sinif": "Children",
+      "Precision": 0.1611231101511879,
+      "Recall": 0.34676169817167646,
+      "F1": 0.2200157294534015,
+      "Destek": 3227
+    },
+    {
+      "Sinif": "Equipment Use",
+      "Precision": 0.3041446316566228,
+      "Recall": 0.3218375845913587,
+      "F1": 0.312741068605754,
+      "Destek": 7684
+    },
+    {
+      "Sinif": "Fireworks",
+      "Precision": 0.2068811438784629,
+      "Recall": 0.7615131578947368,
+      "F1": 0.3253689388615601,
+      "Destek": 608
+    },
+    {
+      "Sinif": "Railroad",
+      "Precision": 0.2381870781099325,
+      "Recall": 0.5760932944606414,
+      "F1": 0.3370288248337029,
+      "Destek": 1715
+    },
+    {
+      "Sinif": "Campfire",
+      "Precision": 0.3028485757121439,
+      "Recall": 0.5044955044955045,
+      "F1": 0.378489788270564,
+      "Destek": 4004
+    },
+    {
+      "Sinif": "Miscellaneous",
+      "Precision": 0.6173782251533032,
+      "Recall": 0.31320068087104536,
+      "F1": 0.41557632398753896,
+      "Destek": 17037
+    },
+    {
+      "Sinif": "Debris Burning",
+      "Precision": 0.6057108140947752,
+      "Recall": 0.3524836485769843,
+      "F1": 0.44563638395351435,
+      "Destek": 22628
+    },
+    {
+      "Sinif": "Arson",
+      "Precision": 0.5261582216899933,
+      "Recall": 0.4799617669147266,
+      "F1": 0.5019994287346472,
+      "Destek": 14647
+    },
+    {
+      "Sinif": "Lightning",
+      "Precision": 0.7905999533110264,
+      "Recall": 0.6916269571136828,
+      "F1": 0.7378090846374497,
+      "Destek": 14690
+    }
+  ],
+  "region_subgroup_test": [
+    {
+      "Bolge": "Midwest",
+      "Kayit": 9295,
+      "Macro-F1": 0.3055,
+      "Accuracy": 0.3536,
+      "Arson Recall": 0.4769
+    },
+    {
+      "Bolge": "South",
+      "Kayit": 45954,
+      "Macro-F1": 0.2828,
+      "Accuracy": 0.3909,
+      "Arson Recall": 0.5856
+    },
+    {
+      "Bolge": "West",
+      "Kayit": 27715,
+      "Macro-F1": 0.2794,
+      "Accuracy": 0.5131,
+      "Arson Recall": 0.1533
+    },
+    {
+      "Bolge": "Northeast",
+      "Kayit": 7023,
+      "Macro-F1": 0.2083,
+      "Accuracy": 0.4448,
+      "Arson Recall": 0.0854
+    }
+  ],
+  "owner_subgroup_test": [
+    {
+      "Arazi Sahibi": "STATE",
+      "Kayit": 1469,
+      "Macro-F1": 0.2905,
+      "Accuracy": 0.4193
+    },
+    {
+      "Arazi Sahibi": "MISSING/NOT SPECIFIED",
+      "Kayit": 47543,
+      "Macro-F1": 0.2892,
+      "Accuracy": 0.3852
+    },
+    {
+      "Arazi Sahibi": "BIA",
+      "Kayit": 5541,
+      "Macro-F1": 0.2805,
+      "Accuracy": 0.4201
+    },
+    {
+      "Arazi Sahibi": "PRIVATE",
+      "Kayit": 15854,
+      "Macro-F1": 0.2552,
+      "Accuracy": 0.3905
+    },
+    {
+      "Arazi Sahibi": "USFS",
+      "Kayit": 9937,
+      "Macro-F1": 0.2226,
+      "Accuracy": 0.6656
+    },
+    {
+      "Arazi Sahibi": "BLM",
+      "Kayit": 3268,
+      "Macro-F1": 0.2033,
+      "Accuracy": 0.7047
+    },
+    {
+      "Arazi Sahibi": "STATE OR PRIVATE",
+      "Kayit": 3696,
+      "Macro-F1": 0.1868,
+      "Accuracy": 0.2535
+    }
+  ]
+}

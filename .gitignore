@@ -1,0 +1,14 @@
+# Python & Virtual Environment
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Buyuk veri dosyalari (GitHub 100 MB siniri nedeniyle README'deki src/prepare_data.py ile uretilir)
+data/*.sqlite
+data/*.zip
+data/*.parquet
+
+# Ortak bolme indeksleri (split_indices.npz) ve sema ozeti (raw_schema_summary.json) depoda tutulur!
+!data/split_indices.npz
+!data/raw_schema_summary.json

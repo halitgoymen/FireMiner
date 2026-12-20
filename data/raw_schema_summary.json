@@ -1,0 +1,266 @@
+{
+  "total_raw_rows": 1880465,
+  "total_raw_columns": 39,
+  "raw_class_counts": {
+    "Debris Burning": 429028,
+    "Miscellaneous": 323805,
+    "Arson": 281455,
+    "Lightning": 278468,
+    "Missing/Undefined": 166723,
+    "Equipment Use": 147612,
+    "Campfire": 76139,
+    "Children": 61167,
+    "Smoking": 52869,
+    "Railroad": 33455,
+    "Powerline": 14448,
+    "Fireworks": 11500,
+    "Structure": 3796
+  },
+  "columns": [
+    {
+      "name": "OBJECTID",
+      "sqlite_type": "INTEGER",
+      "null_count": 0,
+      "null_pct": 0.0
+    },
+    {
+      "name": "FOD_ID",
+      "sqlite_type": "int32",
+      "null_count": 0,
+      "null_pct": 0.0
+    },
+    {
+      "name": "FPA_ID",
+      "sqlite_type": "text(100)",
+      "null_count": 0,
+      "null_pct": 0.0
+    },
+    {
+      "name": "SOURCE_SYSTEM_TYPE",
+      "sqlite_type": "text(255)",
+      "null_count": 0,
+      "null_pct": 0.0
+    },
+    {
+      "name": "SOURCE_SYSTEM",
+      "sqlite_type": "text(30)",
+      "null_count": 0,
+      "null_pct": 0.0
+    },
+    {
+      "name": "NWCG_REPORTING_AGENCY",
+      "sqlite_type": "text(255)",
+      "null_count": 0,
+      "null_pct": 0.0
+    },
+    {
+      "name": "NWCG_REPORTING_UNIT_ID",
+      "sqlite_type": "text(255)",
+      "null_count": 0,
+      "null_pct": 0.0
+    },
+    {
+      "name": "NWCG_REPORTING_UNIT_NAME",
+      "sqlite_type": "text(255)",
+      "null_count": 0,
+      "null_pct": 0.0
+    },
+    {
+      "name": "SOURCE_REPORTING_UNIT",
+      "sqlite_type": "text(30)",
+      "null_count": 0,
+      "null_pct": 0.0
+    },
+    {
+      "name": "SOURCE_REPORTING_UNIT_NAME",
+      "sqlite_type": "text(255)",
+      "null_count": 0,
+      "null_pct": 0.0
+    },
+    {
+      "name": "LOCAL_FIRE_REPORT_ID",
+      "sqlite_type": "text(255)",
+      "null_count": 1459286,
+      "null_pct": 77.602
+    },
+    {
+      "name": "LOCAL_INCIDENT_ID",
+      "sqlite_type": "text(255)",
+      "null_count": 820821,
+      "null_pct": 43.65
+    },
+    {
+      "name": "FIRE_CODE",
+      "sqlite_type": "text(10)",
+      "null_count": 1555636,
+      "null_pct": 82.726
+    },
+    {
+      "name": "FIRE_NAME",
+      "sqlite_type": "text(255)",
+      "null_count": 957189,
+      "null_pct": 50.902
+    },
+    {
+      "name": "ICS_209_INCIDENT_NUMBER",
+      "sqlite_type": "text(255)",
+      "null_count": 1854748,
+      "null_pct": 98.632
+    },
+    {
+      "name": "ICS_209_NAME",
+      "sqlite_type": "text(255)",
+      "null_count": 1854748,
+      "null_pct": 98.632
+    },
+    {
+      "name": "MTBS_ID",
+      "sqlite_type": "text(255)",
+      "null_count": 1869462,
+      "null_pct": 99.415
+    },
+    {
+      "name": "MTBS_FIRE_NAME",
+      "sqlite_type": "text(50)",
+      "null_count": 1869462,
+      "null_pct": 99.415
+    },
+    {
+      "name": "COMPLEX_NAME",
+      "sqlite_type": "text(255)",
+      "null_count": 1875282,
+      "null_pct": 99.724
+    },
+    {
+      "name": "FIRE_YEAR",
+      "sqlite_type": "int16",
+      "null_count": 0,
+      "null_pct": 0.0
+    },
+    {
+      "name": "DISCOVERY_DATE",
+      "sqlite_type": "realdate",
+      "null_count": 0,
+      "null_pct": 0.0
+    },
+    {
+      "name": "DISCOVERY_DOY",
+      "sqlite_type": "int32",
+      "null_count": 0,
+      "null_pct": 0.0
+    },
+    {
+      "name": "DISCOVERY_TIME",
+      "sqlite_type": "text(4)",
+      "null_count": 882638,
+      "null_pct": 46.937
+    },
+    {
+      "name": "STAT_CAUSE_CODE",
+      "sqlite_type": "float64",
+      "null_count": 0,
+      "null_pct": 0.0
+    },
+    {
+      "name": "STAT_CAUSE_DESCR",
+      "sqlite_type": "text(100)",
+      "null_count": 0,
+      "null_pct": 0.0
+    },
+    {
+      "name": "CONT_DATE",
+      "sqlite_type": "realdate",
+      "null_count": 891531,
+      "null_pct": 47.41
+    },
+    {
+      "name": "CONT_DOY",
+      "sqlite_type": "int32",
+      "null_count": 891531,
+      "null_pct": 47.41
+    },
+    {
+      "name": "CONT_TIME",
+      "sqlite_type": "text(4)",
+      "null_count": 972173,
+      "null_pct": 51.699
+    },
+    {
+      "name": "FIRE_SIZE",
+      "sqlite_type": "float64",
+      "null_count": 0,
+      "null_pct": 0.0
+    },
+    {
+      "name": "FIRE_SIZE_CLASS",
+      "sqlite_type": "text(1)",
+      "null_count": 0,
+      "null_pct": 0.0
+    },
+    {
+      "name": "LATITUDE",
+      "sqlite_type": "float64",
+      "null_count": 0,
+      "null_pct": 0.0
+    },
+    {
+      "name": "LONGITUDE",
+      "sqlite_type": "float64",
+      "null_count": 0,
+      "null_pct": 0.0
+    },
+    {
+      "name": "OWNER_CODE",
+      "sqlite_type": "float64",
+      "null_count": 0,
+      "null_pct": 0.0
+    },
+    {
+      "name": "OWNER_DESCR",
+      "sqlite_type": "text(100)",
+      "null_count": 0,
+      "null_pct": 0.0
+    },
+    {
+      "name": "STATE",
+      "sqlite_type": "text(255)",
+      "null_count": 0,
+      "null_pct": 0.0
+    },
+    {
+      "name": "COUNTY",
+      "sqlite_type": "text(255)",
+      "null_count": 678148,
+      "null_pct": 36.063
+    },
+    {
+      "name": "FIPS_CODE",
+      "sqlite_type": "text(255)",
+      "null_count": 678148,
+      "null_pct": 36.063
+    },
+    {
+      "name": "FIPS_NAME",
+      "sqlite_type": "text(255)",
+      "null_count": 678148,
+      "null_pct": 36.063
+    },
+    {
+      "name": "Shape",
+      "sqlite_type": "POINT",
+      "null_count": 0,
+      "null_pct": 0.0
+    }
+  ],
+  "cleaning": {
+    "raw_rows": 1880465,
+    "dropped_missing_undefined": 166723,
+    "dropped_invalid_coords": 0,
+    "dropped_duplicates": 14248,
+    "clean_rows": 1699494,
+    "sample_rows": 450000,
+    "train_rows": 360000,
+    "test_rows": 90000,
+    "random_state": 42
+  }
+}
