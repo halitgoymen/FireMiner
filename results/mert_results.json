@@ -1,0 +1,698 @@
+{
+  "student": "Mert Ali Kızılkaya (23040301051)",
+  "feature_selection": "Gömülü L1 (SelectFromModel + LogisticRegression, C=0.01, en güçlü 92)",
+  "best_model": "Soft Voting (RF + HistGB), Tümü (Referans)",
+  "n_features_all": 185,
+  "n_features_selected": 92,
+  "class_weight_alpha": 0.5,
+  "best_params": {
+    "LogisticRegression": {
+      "C": 1.0
+    },
+    "DecisionTree": {
+      "max_depth": 24,
+      "min_samples_leaf": 100
+    },
+    "RandomForest": {
+      "min_samples_leaf": 5,
+      "max_features": 0.3,
+      "max_depth": 24
+    },
+    "HistGradientBoosting": {
+      "min_samples_leaf": 50,
+      "max_leaf_nodes": 63,
+      "learning_rate": 0.2,
+      "l2_regularization": 1.0
+    }
+  },
+  "c_curve": [
+    {
+      "Ayar": "C=0,001",
+      "kalan": 27.3333,
+      "f1": 0.3462,
+      "ss": 0.0048
+    },
+    {
+      "Ayar": "C=0,003",
+      "kalan": 55.6667,
+      "f1": 0.3428,
+      "ss": 0.004
+    },
+    {
+      "Ayar": "C=0,01",
+      "kalan": 111.3333,
+      "f1": 0.3405,
+      "ss": 0.0041
+    },
+    {
+      "Ayar": "C=0,03",
+      "kalan": 152.6667,
+      "f1": 0.3398,
+      "ss": 0.0048
+    },
+    {
+      "Ayar": "C=0,01, en güçlü 92",
+      "kalan": 92.0,
+      "f1": 0.3433,
+      "ss": 0.0021
+    },
+    {
+      "Ayar": "Tümü",
+      "kalan": 185.3333,
+      "f1": 0.3385,
+      "ss": 0.0016
+    }
+  ],
+  "alpha_curve": [
+    {
+      "Model": "Lojistik Regresyon",
+      "alpha": 0.0,
+      "Macro-F1": 0.2758,
+      "Accuracy": 0.4798,
+      "Balanced Accuracy": 0.2771
+    },
+    {
+      "Model": "Lojistik Regresyon",
+      "alpha": 0.25,
+      "Macro-F1": 0.2931,
+      "Accuracy": 0.4748,
+      "Balanced Accuracy": 0.3006
+    },
+    {
+      "Model": "Lojistik Regresyon",
+      "alpha": 0.5,
+      "Macro-F1": 0.3054,
+      "Accuracy": 0.455,
+      "Balanced Accuracy": 0.3423
+    },
+    {
+      "Model": "Lojistik Regresyon",
+      "alpha": 0.75,
+      "Macro-F1": 0.291,
+      "Accuracy": 0.4113,
+      "Balanced Accuracy": 0.3759
+    },
+    {
+      "Model": "Lojistik Regresyon",
+      "alpha": 1.0,
+      "Macro-F1": 0.2645,
+      "Accuracy": 0.3432,
+      "Balanced Accuracy": 0.3947
+    },
+    {
+      "Model": "Karar Ağacı",
+      "alpha": 0.0,
+      "Macro-F1": 0.2974,
+      "Accuracy": 0.4999,
+      "Balanced Accuracy": 0.2928
+    },
+    {
+      "Model": "Karar Ağacı",
+      "alpha": 0.25,
+      "Macro-F1": 0.3209,
+      "Accuracy": 0.4919,
+      "Balanced Accuracy": 0.3223
+    },
+    {
+      "Model": "Karar Ağacı",
+      "alpha": 0.5,
+      "Macro-F1": 0.319,
+      "Accuracy": 0.46,
+      "Balanced Accuracy": 0.3702
+    },
+    {
+      "Model": "Karar Ağacı",
+      "alpha": 0.75,
+      "Macro-F1": 0.2924,
+      "Accuracy": 0.4024,
+      "Balanced Accuracy": 0.3872
+    },
+    {
+      "Model": "Karar Ağacı",
+      "alpha": 1.0,
+      "Macro-F1": 0.254,
+      "Accuracy": 0.3241,
+      "Balanced Accuracy": 0.3855
+    },
+    {
+      "Model": "Random Forest",
+      "alpha": 0.0,
+      "Macro-F1": 0.2911,
+      "Accuracy": 0.508,
+      "Balanced Accuracy": 0.2898
+    },
+    {
+      "Model": "Random Forest",
+      "alpha": 0.25,
+      "Macro-F1": 0.3179,
+      "Accuracy": 0.5085,
+      "Balanced Accuracy": 0.3165
+    },
+    {
+      "Model": "Random Forest",
+      "alpha": 0.5,
+      "Macro-F1": 0.3385,
+      "Accuracy": 0.4992,
+      "Balanced Accuracy": 0.3553
+    },
+    {
+      "Model": "Random Forest",
+      "alpha": 0.75,
+      "Macro-F1": 0.3301,
+      "Accuracy": 0.4629,
+      "Balanced Accuracy": 0.3983
+    },
+    {
+      "Model": "Random Forest",
+      "alpha": 1.0,
+      "Macro-F1": 0.3023,
+      "Accuracy": 0.4004,
+      "Balanced Accuracy": 0.4214
+    }
+  ],
+  "selected_features": [
+    "bin__DISCOVERY_TIME_MISSING",
+    "bin__IS_JULY4_PERIOD",
+    "bin__IS_WEEKEND",
+    "cat__COUNTY_Bilinmiyor",
+    "cat__COUNTY_infrequent_sklearn",
+    "cat__DISCOVERY_DOW_2",
+    "cat__DISCOVERY_DOW_3",
+    "cat__DISCOVERY_MONTH_1",
+    "cat__DISCOVERY_MONTH_11",
+    "cat__DISCOVERY_MONTH_3",
+    "cat__DISCOVERY_MONTH_5",
+    "cat__DISCOVERY_MONTH_6",
+    "cat__DISCOVERY_MONTH_7",
+    "cat__DISCOVERY_MONTH_8",
+    "cat__DISCOVERY_MONTH_9",
+    "cat__NWCG_REPORTING_AGENCY_BIA",
+    "cat__NWCG_REPORTING_AGENCY_BLM",
+    "cat__NWCG_REPORTING_AGENCY_FS",
+    "cat__NWCG_REPORTING_AGENCY_NPS",
+    "cat__NWCG_REPORTING_AGENCY_ST/C&L",
+    "cat__NWCG_REPORTING_UNIT_NAME_Central California District",
+    "cat__NWCG_REPORTING_UNIT_NAME_Fire Department of New York",
+    "cat__NWCG_REPORTING_UNIT_NAME_Florida Forest Service",
+    "cat__NWCG_REPORTING_UNIT_NAME_Georgia Forestry Commission",
+    "cat__NWCG_REPORTING_UNIT_NAME_Kentucky Division of Forestry",
+    "cat__NWCG_REPORTING_UNIT_NAME_Louisiana Office of Forestry",
+    "cat__NWCG_REPORTING_UNIT_NAME_Minnesota Department of Natural Resources",
+    "cat__NWCG_REPORTING_UNIT_NAME_Mississippi Forestry Commission",
+    "cat__NWCG_REPORTING_UNIT_NAME_Nebraska Department of Forestry",
+    "cat__NWCG_REPORTING_UNIT_NAME_New Jersey Forest Fire Service",
+    "cat__NWCG_REPORTING_UNIT_NAME_North Carolina Forest Service",
+    "cat__NWCG_REPORTING_UNIT_NAME_Pine Ridge Agency",
+    "cat__NWCG_REPORTING_UNIT_NAME_Riverside Unit",
+    "cat__NWCG_REPORTING_UNIT_NAME_South Carolina Forestry Commission",
+    "cat__NWCG_REPORTING_UNIT_NAME_Tennessee Division of Forestry",
+    "cat__NWCG_REPORTING_UNIT_NAME_Texas A & M Forest Service",
+    "cat__NWCG_REPORTING_UNIT_NAME_Virginia Department of Forestry",
+    "cat__NWCG_REPORTING_UNIT_NAME_Washington State Headquarters",
+    "cat__NWCG_REPORTING_UNIT_NAME_West Virginia Division of Forestry",
+    "cat__NWCG_REPORTING_UNIT_NAME_Wisconsin Department of Natural Resources",
+    "cat__NWCG_REPORTING_UNIT_NAME_infrequent_sklearn",
+    "cat__OWNER_DESCR_BIA",
+    "cat__OWNER_DESCR_BLM",
+    "cat__OWNER_DESCR_MISSING/NOT SPECIFIED",
+    "cat__OWNER_DESCR_NPS",
+    "cat__OWNER_DESCR_PRIVATE",
+    "cat__OWNER_DESCR_STATE OR PRIVATE",
+    "cat__OWNER_DESCR_USFS",
+    "cat__SOURCE_SYSTEM_DOI-WFMI",
+    "cat__SOURCE_SYSTEM_FS-FIRESTAT",
+    "cat__SOURCE_SYSTEM_ST-ALALS",
+    "cat__SOURCE_SYSTEM_ST-CACDF",
+    "cat__SOURCE_SYSTEM_ST-FLFLS",
+    "cat__SOURCE_SYSTEM_ST-GAGAS",
+    "cat__SOURCE_SYSTEM_ST-LALAS",
+    "cat__SOURCE_SYSTEM_ST-MSMSS",
+    "cat__SOURCE_SYSTEM_ST-NASF",
+    "cat__SOURCE_SYSTEM_ST-NCNCS",
+    "cat__SOURCE_SYSTEM_ST-TXTXS",
+    "cat__SOURCE_SYSTEM_ST-WIWIS",
+    "cat__SOURCE_SYSTEM_TYPE_FED",
+    "cat__SOURCE_SYSTEM_TYPE_NONFED",
+    "cat__STATE_AK",
+    "cat__STATE_AL",
+    "cat__STATE_AR",
+    "cat__STATE_CA",
+    "cat__STATE_CO",
+    "cat__STATE_FL",
+    "cat__STATE_GA",
+    "cat__STATE_MN",
+    "cat__STATE_MS",
+    "cat__STATE_MT",
+    "cat__STATE_NC",
+    "cat__STATE_ND",
+    "cat__STATE_NJ",
+    "cat__STATE_NM",
+    "cat__STATE_NY",
+    "cat__STATE_OK",
+    "cat__STATE_OR",
+    "cat__STATE_SC",
+    "cat__STATE_SD",
+    "cat__STATE_TN",
+    "cat__STATE_TX",
+    "cat__STATE_VA",
+    "cat__STATE_WI",
+    "num__DISCOVERY_DOY",
+    "num__DISCOVERY_HOUR",
+    "num__DOY_COS",
+    "num__DOY_SIN",
+    "num__FIRE_YEAR",
+    "num__LATITUDE",
+    "num__LONGITUDE"
+  ],
+  "selection_overlap": {
+    "L1 (Mert)": {
+      "L1 (Mert)": 92,
+      "Ağaç (Efe)": 77,
+      "MI (Halit)": 75
+    },
+    "Ağaç (Efe)": {
+      "L1 (Mert)": 77,
+      "Ağaç (Efe)": 92,
+      "MI (Halit)": 75
+    },
+    "MI (Halit)": {
+      "L1 (Mert)": 75,
+      "Ağaç (Efe)": 75,
+      "MI (Halit)": 92
+    }
+  },
+  "selection_effect": [
+    {
+      "Model": "LogisticRegression (Ayarlı)",
+      "Tümü": 0.3099,
+      "L1": 0.3008,
+      "Fark (ort.)": -0.0091,
+      "Fark (ss)": 0.0026,
+      "Aynı yöndeki kat": "5/5",
+      "Aşırı öğrenme farkı (Tümü)": 0.0031,
+      "Aşırı öğrenme farkı (L1)": 0.002,
+      "Süre Tümü (sn)": 35.8344,
+      "Süre L1 (sn)": 31.1688
+    },
+    {
+      "Model": "DecisionTree (Ayarlı)",
+      "Tümü": 0.3426,
+      "L1": 0.3429,
+      "Fark (ort.)": 0.0003,
+      "Fark (ss)": 0.001,
+      "Aynı yöndeki kat": "3/5",
+      "Aşırı öğrenme farkı (Tümü)": 0.0269,
+      "Aşırı öğrenme farkı (L1)": 0.0269,
+      "Süre Tümü (sn)": 10.7361,
+      "Süre L1 (sn)": 9.868
+    },
+    {
+      "Model": "RandomForest (Ayarlı)",
+      "Tümü": 0.3799,
+      "L1": 0.3798,
+      "Fark (ort.)": -0.0,
+      "Fark (ss)": 0.001,
+      "Aynı yöndeki kat": "3/5",
+      "Aşırı öğrenme farkı (Tümü)": 0.1955,
+      "Aşırı öğrenme farkı (L1)": 0.1928,
+      "Süre Tümü (sn)": 34.254,
+      "Süre L1 (sn)": 23.4405
+    },
+    {
+      "Model": "HistGradientBoosting (Ayarlı)",
+      "Tümü": 0.379,
+      "L1": 0.3774,
+      "Fark (ort.)": -0.0016,
+      "Fark (ss)": 0.002,
+      "Aynı yöndeki kat": "4/5",
+      "Aşırı öğrenme farkı (Tümü)": 0.1273,
+      "Aşırı öğrenme farkı (L1)": 0.1338,
+      "Süre Tümü (sn)": 63.3673,
+      "Süre L1 (sn)": 49.3079
+    },
+    {
+      "Model": "Soft Voting (RF + HistGB)",
+      "Tümü": 0.3854,
+      "L1": 0.3841,
+      "Fark (ort.)": -0.0013,
+      "Fark (ss)": 0.0009,
+      "Aynı yöndeki kat": "4/5",
+      "Aşırı öğrenme farkı (Tümü)": 0.1644,
+      "Aşırı öğrenme farkı (L1)": 0.1678,
+      "Süre Tümü (sn)": 149.4427,
+      "Süre L1 (sn)": 91.6812
+    }
+  ],
+  "permutation_importance": [
+    {
+      "Grup": "Koordinat (enlem, boylam)",
+      "mean": 0.1109,
+      "std": 0.0026
+    },
+    {
+      "Grup": "Mevsim ve gün (tarih)",
+      "mean": 0.0973,
+      "std": 0.0049
+    },
+    {
+      "Grup": "Kaynak sistem",
+      "mean": 0.0537,
+      "std": 0.0018
+    },
+    {
+      "Grup": "Raporlayan kurum ve birim",
+      "mean": 0.0496,
+      "std": 0.0029
+    },
+    {
+      "Grup": "Yıl",
+      "mean": 0.0411,
+      "std": 0.0032
+    },
+    {
+      "Grup": "Arazi sahibi",
+      "mean": 0.0286,
+      "std": 0.0021
+    },
+    {
+      "Grup": "Eyalet",
+      "mean": 0.0208,
+      "std": 0.0024
+    },
+    {
+      "Grup": "Keşif saati (ve eksikliği)",
+      "mean": 0.0137,
+      "std": 0.0004
+    },
+    {
+      "Grup": "İlçe",
+      "mean": 0.004,
+      "std": 0.0026
+    }
+  ],
+  "table": [
+    {
+      "Aile": "Kukla",
+      "Model": "DummyClassifier (most_frequent)",
+      "Oznitelik Alt Kumesi": "Tümü (Referans) (185)",
+      "CV Macro-F1": "0.0335 ± 0.0000",
+      "CV Bal. Acc": "0.0833 ± 0.0000",
+      "CV Accuracy": "0.2514 ± 0.0000",
+      "CV ROC-AUC": "0.5000 ± 0.0000",
+      "CV Arson Rec": "0.0000 ± 0.0000",
+      "Train Macro-F1": 0.0335,
+      "Test Macro-F1": 0.0335,
+      "Test Bal. Acc": 0.0833,
+      "Test Accuracy": 0.2514,
+      "Test ROC-AUC": 0.5,
+      "Test Arson Rec": 0.0,
+      "Egitim Suresi (sn/kat)": 2.1
+    },
+    {
+      "Aile": "Temel",
+      "Model": "LogisticRegression (Ayarlı)",
+      "Oznitelik Alt Kumesi": "Tümü (Referans) (185)",
+      "CV Macro-F1": "0.3099 ± 0.0017",
+      "CV Bal. Acc": "0.3471 ± 0.0017",
+      "CV Accuracy": "0.4606 ± 0.0025",
+      "CV ROC-AUC": "0.8298 ± 0.0018",
+      "CV Arson Rec": "0.3903 ± 0.0045",
+      "Train Macro-F1": 0.3131,
+      "Test Macro-F1": 0.3124,
+      "Test Bal. Acc": 0.3509,
+      "Test Accuracy": 0.4623,
+      "Test ROC-AUC": 0.8302,
+      "Test Arson Rec": 0.3908,
+      "Egitim Suresi (sn/kat)": 35.8
+    },
+    {
+      "Aile": "Temel",
+      "Model": "LogisticRegression (Ayarlı)",
+      "Oznitelik Alt Kumesi": "L1 (Lasso) (92)",
+      "CV Macro-F1": "0.3008 ± 0.0020",
+      "CV Bal. Acc": "0.3360 ± 0.0034",
+      "CV Accuracy": "0.4524 ± 0.0016",
+      "CV ROC-AUC": "0.8218 ± 0.0018",
+      "CV Arson Rec": "0.3565 ± 0.0052",
+      "Train Macro-F1": 0.3028,
+      "Test Macro-F1": 0.3024,
+      "Test Bal. Acc": 0.3365,
+      "Test Accuracy": 0.4518,
+      "Test ROC-AUC": 0.8214,
+      "Test Arson Rec": 0.3587,
+      "Egitim Suresi (sn/kat)": 31.2
+    },
+    {
+      "Aile": "Temel",
+      "Model": "DecisionTree (Ayarlı)",
+      "Oznitelik Alt Kumesi": "Tümü (Referans) (185)",
+      "CV Macro-F1": "0.3426 ± 0.0026",
+      "CV Bal. Acc": "0.3886 ± 0.0024",
+      "CV Accuracy": "0.4880 ± 0.0018",
+      "CV ROC-AUC": "0.8280 ± 0.0043",
+      "CV Arson Rec": "0.4860 ± 0.0086",
+      "Train Macro-F1": 0.3695,
+      "Test Macro-F1": 0.3467,
+      "Test Bal. Acc": 0.3941,
+      "Test Accuracy": 0.4919,
+      "Test ROC-AUC": 0.831,
+      "Test Arson Rec": 0.4876,
+      "Egitim Suresi (sn/kat)": 10.7
+    },
+    {
+      "Aile": "Temel",
+      "Model": "DecisionTree (Ayarlı)",
+      "Oznitelik Alt Kumesi": "L1 (Lasso) (92)",
+      "CV Macro-F1": "0.3429 ± 0.0026",
+      "CV Bal. Acc": "0.3890 ± 0.0028",
+      "CV Accuracy": "0.4878 ± 0.0023",
+      "CV ROC-AUC": "0.8279 ± 0.0040",
+      "CV Arson Rec": "0.4826 ± 0.0069",
+      "Train Macro-F1": 0.3698,
+      "Test Macro-F1": 0.3465,
+      "Test Bal. Acc": 0.3945,
+      "Test Accuracy": 0.4913,
+      "Test ROC-AUC": 0.8315,
+      "Test Arson Rec": 0.4848,
+      "Egitim Suresi (sn/kat)": 9.9
+    },
+    {
+      "Aile": "Topluluk",
+      "Model": "RandomForest (Ayarlı)",
+      "Oznitelik Alt Kumesi": "Tümü (Referans) (185)",
+      "CV Macro-F1": "0.3799 ± 0.0028",
+      "CV Bal. Acc": "0.4056 ± 0.0035",
+      "CV Accuracy": "0.5325 ± 0.0013",
+      "CV ROC-AUC": "0.8649 ± 0.0019",
+      "CV Arson Rec": "0.5153 ± 0.0025",
+      "Train Macro-F1": 0.5754,
+      "Test Macro-F1": 0.3861,
+      "Test Bal. Acc": 0.4133,
+      "Test Accuracy": 0.5342,
+      "Test ROC-AUC": 0.8687,
+      "Test Arson Rec": 0.5211,
+      "Egitim Suresi (sn/kat)": 34.3
+    },
+    {
+      "Aile": "Topluluk",
+      "Model": "RandomForest (Ayarlı)",
+      "Oznitelik Alt Kumesi": "L1 (Lasso) (92)",
+      "CV Macro-F1": "0.3798 ± 0.0027",
+      "CV Bal. Acc": "0.4066 ± 0.0026",
+      "CV Accuracy": "0.5321 ± 0.0017",
+      "CV ROC-AUC": "0.8649 ± 0.0022",
+      "CV Arson Rec": "0.5154 ± 0.0031",
+      "Train Macro-F1": 0.5727,
+      "Test Macro-F1": 0.3839,
+      "Test Bal. Acc": 0.4115,
+      "Test Accuracy": 0.5333,
+      "Test ROC-AUC": 0.8683,
+      "Test Arson Rec": 0.5209,
+      "Egitim Suresi (sn/kat)": 23.4
+    },
+    {
+      "Aile": "Topluluk",
+      "Model": "HistGradientBoosting (Ayarlı)",
+      "Oznitelik Alt Kumesi": "Tümü (Referans) (185)",
+      "CV Macro-F1": "0.3790 ± 0.0016",
+      "CV Bal. Acc": "0.4079 ± 0.0023",
+      "CV Accuracy": "0.5262 ± 0.0015",
+      "CV ROC-AUC": "0.8653 ± 0.0011",
+      "CV Arson Rec": "0.5189 ± 0.0052",
+      "Train Macro-F1": 0.5063,
+      "Test Macro-F1": 0.3822,
+      "Test Bal. Acc": 0.4103,
+      "Test Accuracy": 0.5296,
+      "Test ROC-AUC": 0.8709,
+      "Test Arson Rec": 0.5265,
+      "Egitim Suresi (sn/kat)": 63.4
+    },
+    {
+      "Aile": "Topluluk",
+      "Model": "HistGradientBoosting (Ayarlı)",
+      "Oznitelik Alt Kumesi": "L1 (Lasso) (92)",
+      "CV Macro-F1": "0.3774 ± 0.0025",
+      "CV Bal. Acc": "0.4054 ± 0.0028",
+      "CV Accuracy": "0.5262 ± 0.0023",
+      "CV ROC-AUC": "0.8643 ± 0.0010",
+      "CV Arson Rec": "0.5213 ± 0.0035",
+      "Train Macro-F1": 0.5112,
+      "Test Macro-F1": 0.3801,
+      "Test Bal. Acc": 0.4115,
+      "Test Accuracy": 0.526,
+      "Test ROC-AUC": 0.869,
+      "Test Arson Rec": 0.5267,
+      "Egitim Suresi (sn/kat)": 49.3
+    },
+    {
+      "Aile": "Topluluk",
+      "Model": "Soft Voting (RF + HistGB)",
+      "Oznitelik Alt Kumesi": "Tümü (Referans) (185)",
+      "CV Macro-F1": "0.3854 ± 0.0027",
+      "CV Bal. Acc": "0.4118 ± 0.0043",
+      "CV Accuracy": "0.5353 ± 0.0011",
+      "CV ROC-AUC": "0.8703 ± 0.0016",
+      "CV Arson Rec": "0.5241 ± 0.0021",
+      "Train Macro-F1": 0.5497,
+      "Test Macro-F1": 0.3888,
+      "Test Bal. Acc": 0.4146,
+      "Test Accuracy": 0.5379,
+      "Test ROC-AUC": 0.8748,
+      "Test Arson Rec": 0.5332,
+      "Egitim Suresi (sn/kat)": 149.4
+    },
+    {
+      "Aile": "Topluluk",
+      "Model": "Soft Voting (RF + HistGB)",
+      "Oznitelik Alt Kumesi": "L1 (Lasso) (92)",
+      "CV Macro-F1": "0.3841 ± 0.0027",
+      "CV Bal. Acc": "0.4103 ± 0.0022",
+      "CV Accuracy": "0.5357 ± 0.0024",
+      "CV ROC-AUC": "0.8700 ± 0.0014",
+      "CV Arson Rec": "0.5271 ± 0.0038",
+      "Train Macro-F1": 0.5519,
+      "Test Macro-F1": 0.3888,
+      "Test Bal. Acc": 0.4177,
+      "Test Accuracy": 0.5355,
+      "Test ROC-AUC": 0.874,
+      "Test Arson Rec": 0.5314,
+      "Egitim Suresi (sn/kat)": 91.7
+    }
+  ],
+  "per_class_test": [
+    {
+      "sinif": "Smoking",
+      "precision": 0.2394,
+      "recall": 0.0565,
+      "f1-score": 0.0914,
+      "support": 2796.0
+    },
+    {
+      "sinif": "Structure",
+      "precision": 0.078,
+      "recall": 0.115,
+      "f1-score": 0.0929,
+      "support": 200.0
+    },
+    {
+      "sinif": "Powerline",
+      "precision": 0.1528,
+      "recall": 0.284,
+      "f1-score": 0.1987,
+      "support": 764.0
+    },
+    {
+      "sinif": "Children",
+      "precision": 0.2771,
+      "recall": 0.2117,
+      "f1-score": 0.24,
+      "support": 3227.0
+    },
+    {
+      "sinif": "Equipment Use",
+      "precision": 0.3611,
+      "recall": 0.3073,
+      "f1-score": 0.332,
+      "support": 7684.0
+    },
+    {
+      "sinif": "Campfire",
+      "precision": 0.3926,
+      "recall": 0.4031,
+      "f1-score": 0.3978,
+      "support": 4004.0
+    },
+    {
+      "sinif": "Railroad",
+      "precision": 0.3905,
+      "recall": 0.5137,
+      "f1-score": 0.4437,
+      "support": 1715.0
+    },
+    {
+      "sinif": "Fireworks",
+      "precision": 0.3634,
+      "recall": 0.6365,
+      "f1-score": 0.4626,
+      "support": 608.0
+    },
+    {
+      "sinif": "Miscellaneous",
+      "precision": 0.559,
+      "recall": 0.4588,
+      "f1-score": 0.504,
+      "support": 17037.0
+    },
+    {
+      "sinif": "Arson",
+      "precision": 0.5405,
+      "recall": 0.5332,
+      "f1-score": 0.5368,
+      "support": 14647.0
+    },
+    {
+      "sinif": "Debris Burning",
+      "precision": 0.5442,
+      "recall": 0.6412,
+      "f1-score": 0.5887,
+      "support": 22628.0
+    },
+    {
+      "sinif": "Lightning",
+      "precision": 0.7426,
+      "recall": 0.8136,
+      "f1-score": 0.7765,
+      "support": 14690.0
+    }
+  ],
+  "region_test": [
+    {
+      "Bölge": "Midwest",
+      "Kayıt": 9295,
+      "Macro-F1": 0.3828,
+      "Accuracy": 0.4822,
+      "Arson Recall": 0.5261
+    },
+    {
+      "Bölge": "West",
+      "Kayıt": 27715,
+      "Macro-F1": 0.3425,
+      "Accuracy": 0.5959,
+      "Arson Recall": 0.2556
+    },
+    {
+      "Bölge": "South",
+      "Kayıt": 45954,
+      "Macro-F1": 0.3195,
+      "Accuracy": 0.5139,
+      "Arson Recall": 0.6133
+    },
+    {
+      "Bölge": "Northeast",
+      "Kayıt": 7023,
+      "Macro-F1": 0.2659,
+      "Accuracy": 0.5402,
+      "Arson Recall": 0.2887
+    }
+  ]
+}
