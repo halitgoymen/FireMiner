@@ -41,7 +41,7 @@
       "Test Accuracy": 0.2514,
       "Test ROC-AUC": 0.5,
       "Test Arson Rec": 0.0,
-      "Egitim Suresi (sn/kat)": 1.7
+      "Egitim Suresi (sn/kat)": 5.4
     },
     {
       "Aile": "Temel",
@@ -58,7 +58,7 @@
       "Test Accuracy": 0.3643,
       "Test ROC-AUC": 0.764,
       "Test Arson Rec": 0.406,
-      "Egitim Suresi (sn/kat)": 22.8
+      "Egitim Suresi (sn/kat)": 23.2
     },
     {
       "Aile": "Temel",
@@ -75,7 +75,24 @@
       "Test Accuracy": 0.3615,
       "Test ROC-AUC": 0.7629,
       "Test Arson Rec": 0.4041,
-      "Egitim Suresi (sn/kat)": 25.2
+      "Egitim Suresi (sn/kat)": 25.0
+    },
+    {
+      "Aile": "Temel",
+      "Model": "LogisticRegression (C=2.0)",
+      "Oznitelik Alt Kumesi": "Tumu (Referans) (185)",
+      "CV Macro-F1": "0.2680 ± 0.0015",
+      "CV Bal. Acc": "0.4035 ± 0.0054",
+      "CV Accuracy": "0.3473 ± 0.0019",
+      "CV ROC-AUC": "0.8190 ± 0.0017",
+      "CV Arson Rec": "0.3554 ± 0.0032",
+      "Train Macro-F1": 0.27,
+      "Test Macro-F1": 0.2664,
+      "Test Bal. Acc": 0.4044,
+      "Test Accuracy": 0.3438,
+      "Test ROC-AUC": 0.8194,
+      "Test Arson Rec": 0.3557,
+      "Egitim Suresi (sn/kat)": 23.0
     },
     {
       "Aile": "Temel",
@@ -92,7 +109,24 @@
       "Test Accuracy": 0.3231,
       "Test ROC-AUC": 0.8068,
       "Test Arson Rec": 0.2952,
-      "Egitim Suresi (sn/kat)": 22.6
+      "Egitim Suresi (sn/kat)": 28.5
+    },
+    {
+      "Aile": "Topluluk",
+      "Model": "RandomForest (Ayarli)",
+      "Oznitelik Alt Kumesi": "Tumu (Referans) (185)",
+      "CV Macro-F1": "0.3075 ± 0.0014",
+      "CV Bal. Acc": "0.4322 ± 0.0036",
+      "CV Accuracy": "0.4056 ± 0.0011",
+      "CV ROC-AUC": "0.8351 ± 0.0021",
+      "CV Arson Rec": "0.4001 ± 0.0021",
+      "Train Macro-F1": 0.3369,
+      "Test Macro-F1": 0.3078,
+      "Test Bal. Acc": 0.4378,
+      "Test Accuracy": 0.4036,
+      "Test ROC-AUC": 0.837,
+      "Test Arson Rec": 0.3964,
+      "Egitim Suresi (sn/kat)": 13.9
     },
     {
       "Aile": "Topluluk",
@@ -109,7 +143,7 @@
       "Test Accuracy": 0.4112,
       "Test ROC-AUC": 0.8386,
       "Test Arson Rec": 0.4064,
-      "Egitim Suresi (sn/kat)": 17.2
+      "Egitim Suresi (sn/kat)": 17.8
     },
     {
       "Aile": "Topluluk",
@@ -126,7 +160,7 @@
       "Test Accuracy": 0.4289,
       "Test ROC-AUC": 0.8598,
       "Test Arson Rec": 0.48,
-      "Egitim Suresi (sn/kat)": 29.8
+      "Egitim Suresi (sn/kat)": 43.3
     },
     {
       "Aile": "Topluluk",
@@ -143,7 +177,7 @@
       "Test Accuracy": 0.4265,
       "Test ROC-AUC": 0.8567,
       "Test Arson Rec": 0.4756,
-      "Egitim Suresi (sn/kat)": 19.0
+      "Egitim Suresi (sn/kat)": 45.6
     }
   ],
   "per_class_test": [

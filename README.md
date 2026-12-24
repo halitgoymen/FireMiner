@@ -36,10 +36,6 @@ Bu projede **1.88 Million US Wildfires (FPA FOD, 4. sürüm, 1992–2015)** veri
 ├── EfeYamanSir_23040301057_FireMiner_FET445_1.ipynb  # Veri sozlugu, EDA ve cografi haritalar
 ├── EfeYamanSir_23040301057_FireMiner_FET445_2.ipynb  # Gomulu agac secimi ve modelleme (Kukla->Temel->Topluluk)
 ├── EfeYamanSir_23040301057_FireMiner_FET445_ReportDraft.md  # Final raporu icin Efe'nin bolum taslagi
-├── HalitGoymen_23040301091_FireMiner_FET445_1.ipynb  # Mutual Information filtresi ve modelleme
-├── HalitGoymen_23040301091_FireMiner_FET445_ReportDraft.md  # Final raporu icin Halit'in bolum taslagi
-├── MertAliKizilkaya_23040301051_FireMiner_FET445_1.ipynb  # L1 (Lasso) secimi, sinif agirligi ve modelleme
-├── MertAliKizilkaya_23040301051_FireMiner_FET445_ReportDraft.md  # Final raporu icin Mert'in bolum taslagi
 ├── requirements.txt
 └── README.md
 ```
@@ -72,14 +68,6 @@ Bu komut veriyi Kaggle (`kagglehub`) veya resmi USFS arşivinden indirir; `Missi
    ```powershell
    jupyter nbconvert --to notebook --execute --inplace EfeYamanSir_23040301057_FireMiner_FET445_2.ipynb
    ```
-3. **Öznitelik Seçimi, Modelleme ve Karşılaştırma (Halit Göymen — Mutual Information Filtresi):**
-   ```powershell
-   jupyter nbconvert --to notebook --execute --inplace HalitGoymen_23040301091_FireMiner_FET445_1.ipynb
-   ```
-4. **Öznitelik Seçimi, Modelleme ve Karşılaştırma (Mert Ali Kızılkaya — L1/Lasso):** Ekip tablosu için `results/` içindeki Efe ve Halit sonuçlarını okur; bu yüzden en son çalıştırılır.
-   ```powershell
-   jupyter nbconvert --to notebook --execute --inplace MertAliKizilkaya_23040301051_FireMiner_FET445_1.ipynb
-   ```
 
 ---
 
@@ -100,20 +88,11 @@ Bu komut veriyi Kaggle (`kagglehub`) veya resmi USFS arşivinden indirir; `Missi
 |---|---|---|---|---|---|---|
 | DummyClassifier (`most_frequent`) | Tümü (185) | 0.0335 ± 0.0000 | 0.0833 ± 0.0000 | 0.0335 | 0.5000 | 0.0000 |
 | LogisticRegression (`C=2.0`) | Gömülü Ağaç (92) | 0.2516 ± 0.0018 | 0.3859 ± 0.0053 | 0.2482 | 0.8068 | 0.2952 |
-| DecisionTree (Ayarlı) | Tümü (185) | 0.2816 ± 0.0021 | 0.3949 ± 0.0082 | 0.2840 | 0.7640 | 0.4060 |
+| LogisticRegression (`C=2.0`) | Tümü (185) | 0.2680 ± 0.0015 | 0.4035 ± 0.0054 | 0.2664 | 0.8194 | 0.3557 |
 | DecisionTree (Ayarlı) | Gömülü Ağaç (92) | 0.2804 ± 0.0014 | 0.3922 ± 0.0058 | 0.2831 | 0.7629 | 0.4041 |
+| DecisionTree (Ayarlı) | Tümü (185) | 0.2816 ± 0.0021 | 0.3949 ± 0.0082 | 0.2840 | 0.7640 | 0.4060 |
+| RandomForest (Ayarlı) | Tümü (185) | 0.3075 ± 0.0014 | 0.4322 ± 0.0036 | 0.3078 | 0.8370 | 0.3964 |
 | RandomForest (Ayarlı) | Gömülü Ağaç (92) | 0.3130 ± 0.0016 | 0.4320 ± 0.0037 | 0.3139 | 0.8386 | 0.4064 |
 | HistGradientBoosting (Ayarlı) | Gömülü Ağaç (92) | 0.3302 ± 0.0019 | 0.4597 ± 0.0043 | 0.3310 | 0.8567 | 0.4756 |
 | **HistGradientBoosting (Ayarlı)** | **Tümü (185)** | **0.3311 ± 0.0016** | **0.4606 ± 0.0034** | **0.3329** | **0.8598** | **0.4800** |
 
----
-
-## 6. Üç Üyenin En İyi Sonuçları (ÇD Macro-F1'e göre)
-
-| Üye | Seçim yolu | Model | Öznitelik Kümesi | CV Macro-F1 | CV Bal. Acc | CV Accuracy | Test Macro-F1 | Test Accuracy |
-|---|---|---|---|---|---|---|---|---|
-| Mert Ali Kızılkaya | L1 (Lasso) | Soft Voting (RF + HistGB) | Tümü (Referans) (185) | 0.3854 ± 0.0027 | 0.4118 ± 0.0043 | 0.5353 ± 0.0011 | 0.3888 | 0.5379 |
-| Halit Göymen | Mutual Information filtresi | k-NN (Ayarlı) | MI Filtre (92) | 0.3383 ± 0.0032 | 0.3566 ± 0.0030 | 0.4653 ± 0.0020 | 0.3353 | 0.4525 |
-| Efe Yaman Sir | Gömülü ağaç önemi | HistGradientBoosting (Ayarli) | Tumu (Referans) (185) | 0.3311 ± 0.0016 | 0.4606 ± 0.0034 | 0.4275 ± 0.0021 | 0.3329 | 0.4289 |
-
-Tam tablolar `results/` klasöründedir.
