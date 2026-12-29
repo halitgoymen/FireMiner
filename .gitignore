@@ -4,11 +4,12 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-# Buyuk veri dosyalari (GitHub 100 MB siniri nedeniyle README'deki src/prepare_data.py ile uretilir)
+# Ham ve ara veri dosyalari (src/prepare_data.py ile uretilir)
 data/*.sqlite
 data/*.zip
 data/*.parquet
 
-# Ortak bolme indeksleri (split_indices.npz) ve sema ozeti (raw_schema_summary.json) depoda tutulur!
+# Kullanilan orneklem, ortak bolme indeksleri ve sema ozeti depoda tutulur!
+!data/wildfires_sample.parquet
 !data/split_indices.npz
 !data/raw_schema_summary.json

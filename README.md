@@ -7,13 +7,14 @@
 - Mert Ali Kızılkaya (`23040301051`)
 
 **Araştırma Sorusu:** *Bir orman yangınının çıkış nedeni, yalnızca keşif anında bilinen bilgilerle (konum, tarih/saat, arazi sahibi, raporlayan kurum) tahmin edilebilir mi?*  
-**Rota:** Çok Sınıflı Sınıflandırma (12 yangın nedeni; `Missing/Undefined` çıkarılmıştır)
+**Rota:** Çok Sınıflı Sınıflandırma (12 yangın nedeni; `Missing/Undefined` çıkarılmıştır)  
+**Sunum videosu:** <https://youtu.be/j4juCnfODLY>
 
 ---
 
 ## 1. Veri Seti ve Atıf
 
-Bu projede **1.88 Million US Wildfires (FPA FOD, 4. sürüm, 1992–2015)** veri seti kullanılmaktadır (Lisans: **CC0: Public Domain**). Dosya boyutu (~796 MB SQLite) GitHub'ın 100 MB sınırını aştığı için ham veri depoda saklanmaz; `src/prepare_data.py` betiği veriyi otomatik olarak indirir ve temizler.
+Bu projede **1.88 Million US Wildfires (FPA FOD, 4. sürüm, 1992–2015)** veri seti kullanılmaktadır (Lisans: **CC0: Public Domain**). Projede kullanılan 450.000 satırlık temizlenmiş örneklem depodadır: `data/wildfires_sample.parquet` (8,4 MB). Bütün not defterleri bu dosyayı okur. Ham SQLite dosyası (~796 MB) GitHub'ın 100 MB sınırını aştığı için depoda saklanmaz; `src/prepare_data.py` betiği onu otomatik olarak indirir ve temizler.
 
 - [1] K. C. Short, "Spatial wildfire occurrence data for the United States, 1992–2015 [FPA_FOD_20170508]," 4. sürüm, Forest Service Research Data Archive, Fort Collins, CO, ABD, 2017. Erişim: https://doi.org/10.2737/RDS-2013-0009.4
 - [2] R. Tatman, "1.88 Million US Wildfires," Kaggle. Erişim: https://www.kaggle.com/datasets/rtatman/188-million-us-wildfires
@@ -27,8 +28,10 @@ Bu projede **1.88 Million US Wildfires (FPA FOD, 4. sürüm, 1992–2015)** veri
 .
 ├── src/
 │   ├── prepare_data.py              # Veri indirme, temizleme, 450k orneklem ve sabit bolme (seed=42)
-│   └── common.py                    # Ortak oznitelik muhendisligi, ColumnTransformer, 5-katli CV ve metrikler
+│   ├── common.py                    # Ortak oznitelik muhendisligi, ColumnTransformer, 5-katli CV ve metrikler
+│   └── report_extras.py             # Final raporundaki ek sayilar ve ekip karsilastirma grafigi
 ├── data/
+│   ├── wildfires_sample.parquet     # Projede kullanilan 450.000 satirlik temizlenmis veri (8,4 MB)
 │   ├── raw_schema_summary.json      # 39 ham sutunun eksiklik/sema ozeti ve temizleme istatistikleri
 │   └── split_indices.npz            # Tum ekip uyelerinin kullandigi sabit %80 egitim / %20 test indeksleri
 ├── figures/                         # EDA haritalari ve modelleme grafikleri (150 DPI PNG)
@@ -40,6 +43,10 @@ Bu projede **1.88 Million US Wildfires (FPA FOD, 4. sürüm, 1992–2015)** veri
 ├── HalitGoymen_23040301091_FireMiner_FET445_ReportDraft.md  # Final raporu icin Halit'in bolum taslagi
 ├── MertAliKizilkaya_23040301051_FireMiner_FET445_1.ipynb  # L1 (Lasso) secimi, sinif agirligi ve modelleme
 ├── MertAliKizilkaya_23040301051_FireMiner_FET445_ReportDraft.md  # Final raporu icin Mert'in bolum taslagi
+├── MertAliKizilkaya_23040301051_FireMiner_FET445_ProjectOutline.pdf  # Proje Onerisi
+├── MertAliKizilkaya_23040301051_FireMiner_FET445_ProjectReport.pdf   # Final raporu (Word dosyasi: .docx)
+├── EfeYamanSir_23040301057_FireMiner_FET445_Presentation.pptx  # PowerPoint sunumu
+├── EfeYamanSir_23040301057_FireMiner_FET445_Presentation.mp4   # Sunum videosu
 ├── requirements.txt
 └── README.md
 ```
@@ -57,7 +64,8 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-### Adım 2 — Veri setini indir ve ortak bölmeyi oluştur
+### Adım 2 — Veri setini indir ve ortak bölmeyi oluştur (isteğe bağlı)
+Kullanılan örneklem ve bölme indeksleri depoda hazırdır; doğrudan Adım 3'e geçilebilir. Veriyi ham dosyadan yeniden üretmek için:
 ```powershell
 python src/prepare_data.py
 ```
@@ -80,6 +88,12 @@ Bu komut veriyi Kaggle (`kagglehub`) veya resmi USFS arşivinden indirir; `Missi
    ```powershell
    jupyter nbconvert --to notebook --execute --inplace MertAliKizilkaya_23040301051_FireMiner_FET445_1.ipynb
    ```
+
+### Adım 4 — Final raporundaki ek sayılar
+```powershell
+python src/report_extras.py
+```
+Seçilen öznitelik listeleri için `--secim`, zaman denemesi için `--zaman` eklenir.
 
 ---
 
